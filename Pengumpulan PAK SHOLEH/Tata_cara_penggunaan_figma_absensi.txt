@@ -1,0 +1,70 @@
+🔰 1. Tampilan Awal
+Pilih salah satu tombol:
+
+Masuk: Untuk login.
+
+Daftar: Untuk membuat akun baru.
+
+👤 2. Proses Daftar Akun (Jika belum punya akun)
+Klik tombol Daftar.
+
+Isi formulir:
+
+Nama
+
+Email
+
+Password
+
+Klik tombol Continue untuk menyelesaikan pendaftaran.
+
+🔐 3. Proses Login
+Klik tombol Masuk.
+
+Masukkan:
+
+Email
+
+Password
+
+Klik tombol Continue.
+
+🧑‍🏫 4. Pilih Peran
+Setelah login:
+
+Klik tombol Guru jika Anda guru.
+
+Klik tombol Siswa jika Anda siswa.
+
+👨‍🎓 5. Proses Absensi (Siswa)
+Isi formulir absensi:
+
+Nama
+
+Tanggal
+
+Kelas
+
+Absen ke-
+
+Keterangan (Hadir, Sakit, Izin, Alpa, dll)
+
+Klik tombol Konfirmasi.
+
+Muncul notifikasi “Terima kasih, telah absen”.
+
+👩‍🏫 6. Melihat Hasil Absensi (Guru)
+Klik tombol Lihat Hasil Absen.
+
+Pilih kelas (misal: RPL XI 2).
+
+Tampil hasil absensi per siswa, dengan status:
+
+Hadir
+
+Alpa
+
+Dispen
+
+🔙 Navigasi
+Tombol Back digunakan untuk kembali ke halaman sebelumnya.
